@@ -49,6 +49,11 @@ return {
 				callback = function(args)
 					local ok = pcall(vim.treesitter.start, args.buf)
 					if not ok then
+                        if args.match == "json" then
+                            vim.api.nvim_buf_call(args.buf, function()
+                                vim.cmd("syntax enable")
+                            end)
+                        end
 						return
 					end
 					vim.opt.foldenable = false
