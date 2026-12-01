@@ -132,6 +132,7 @@ assign [class="firefox"]               $ws1
 assign [class="Alacritty"]             $ws2
 assign [class="Code"]                  $ws3
 assign [class="jetbrains-idea"]        $ws3
+assign [class="VirtualBox Manager"]    $ws3
 assign [class="Nemo"]                  $ws4
 assign [class="Thunar"]                $ws4
 assign [class="discord"]               $ws5
@@ -144,7 +145,6 @@ assign [class="Spotify"]               $ws7
 assign [class="vlc"]                   $ws7
 assign [class="mpv"]                   $ws7
 assign [class="Virt-manager"]          $ws8
-assign [class="VirtualBox Manager"]    $ws8
 assign [class="Wireshark"]             $ws9
 
 # Floating windows
