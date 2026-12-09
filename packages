@@ -23,6 +23,8 @@
 
 - `doxygen` - Documentation generator for source code
 - `dotnet-sdk-6.0` - .NET development framework
+- `gdb` - GNU debugger
+- `gef` - GDB Enhanced Features debugger extension
 - `git-delta` - Syntax highlighting for `git diff`
 
 - `gitui` - Terminal-based Git user interface
@@ -53,6 +55,12 @@
 - `gimp` - Image manipulation program
 - `evince` - Document viewer
 
+## Software Defined Radio
+- `gnuradio` - Signal processing runtime and SDR toolkit
+- `gnuradio-companion` - Visual flowgraph editor for GNU Radio
+- `hackrf` - HackRF One command-line tools and driver
+- `soapyhackrf` - SoapySDR driver for HackRF devices
+
 ## Productivity and Utilities
 - `fish` - Friendly interactive shell
 - `lazydocker` - Terminal UI for Docker
@@ -76,6 +84,10 @@
 - `retroarch-assets-glui` - RetroArch assets (GLUI)
 - `retroarch-assets-ozone` - RetroArch assets (Ozone)
 - `retroarch-assets-xmb` - RetroArch assets (XMB)
+- `libretro-genesis-plus-gx` - Sega Master System, Game Gear, and Mega Drive/Genesis core
+- `libretro-mupen64plus-next` - Nintendo 64 core
+- `libretro-nestopia` - Nintendo Entertainment System core
+- `libretro-snes9x` - Super Nintendo Entertainment System core
 - `steam` - Digital game distribution platform
 
 ## Communication

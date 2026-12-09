@@ -63,6 +63,8 @@ feh
 figlet
 file-roller
 fzf
+gdb
+gef
 gettext
 github-cli
 gimp
@@ -76,10 +78,14 @@ gnome-screenshot
 gnupg
 go
 goaccess
+gnuradio
+gnuradio-companion
 gopls
 gparted
 gping
 grub
+hackrf
+soapyhackrf
 helium-browser-bin
 helix
 helm
@@ -122,6 +128,7 @@ neovim
 nodejs
 npm
 obsidian
+opencode
 jdk-openjdk
 openssl
 pass
@@ -151,6 +158,10 @@ retroarch
 retroarch-assets-glui
 retroarch-assets-ozone
 retroarch-assets-xmb
+libretro-genesis-plus-gx
+libretro-mupen64plus-next
+libretro-nestopia
+libretro-snes9x
 ripgrep
 rkhunter
 rofi

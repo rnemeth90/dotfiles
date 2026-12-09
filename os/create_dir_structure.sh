@@ -12,8 +12,19 @@ create_repo_dir() {
   fi
 }
 
+create_retroarch_dirs() {
+  mkdir -p \
+    "$HOME/Games/RetroArch/roms" \
+    "$HOME/Games/RetroArch/saves" \
+    "$HOME/Games/RetroArch/states" \
+    "$HOME/Games/RetroArch/system" \
+    "$HOME/Games/RetroArch/playlists" \
+    "$HOME/Games/RetroArch/thumbnails"
+}
+
 main() {
   print_in_purple "\n • Create directory structure\n\n"
   create_repo_dir
+  create_retroarch_dirs
 }
 

@@ -19,6 +19,7 @@ create_symlinks() {
         "shell/curlrc"
         "shell/inputrc"
         "git/gitconfig"
+        ".gdbinit"
         "conf/.Xresources"
         "conf/.xinitrc"
         "golang/cobra.yaml"
@@ -114,6 +115,8 @@ create_config_symlinks() {
         "config/tmux"
         "config/powershell"
         "config/dir_colors"
+        "config/retroarch"
+        "config/gnuradio"
         "config/copilot-system-prompt.md"
     )
 

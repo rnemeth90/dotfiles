@@ -141,7 +141,8 @@ setup_arch_system() {
 
   local setup_user="${SUDO_USER:-$(id -un)}"
   local group groups_changed=0
-  for group in audio video; do
+  execute "sudo groupadd --force --system hackrf" "Ensuring the hackrf group exists"
+  for group in audio video hackrf; do
     if ! id -nG "$setup_user" | tr ' ' '\n' | grep -Fxq "$group"; then
       if execute "sudo usermod -aG '$group' '$setup_user'" "Adding $setup_user to the $group group"; then
         groups_changed=1
@@ -155,6 +156,9 @@ setup_arch_system() {
 
   execute "sudo cp '$DOTFILES_DIR/os/arch/etc/X11/Xwrapper.config' /etc/X11/Xwrapper.config" \
     "Installing Xwrapper.config (allow startx from non-console sessions)"
+
+  execute "sudo mkdir -p /etc/udev/rules.d && sudo cp '$DOTFILES_DIR/os/arch/etc/udev/rules.d/60-hackrf-access.rules' /etc/udev/rules.d/60-hackrf-access.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --action=add --subsystem-match=usb --attr-match=idVendor=1d50 --attr-match=idProduct=6089" \
+    "Installing HackRF USB access rule"
 
   execute "sudo mkdir -p /etc/xdg/reflector && sudo cp '$DOTFILES_DIR/os/arch/etc/xdg/reflector/reflector.conf' /etc/xdg/reflector/reflector.conf" \
     "Installing reflector mirror config"
